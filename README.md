@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Bruno Storti Occhiuto
 
-I'm a Software Engineering student and currently working as an IT Intern at Tegma Logística S/A, in the Software Architecture team.  
+I'm a Software Engineering student and currently working as an IT Intern at Hvar Consulting.
 I focus on automation, AI integration, and building practical solutions that solve real business problems.
 
 ## 🚀 Skills & Technologies
