@@ -13,20 +13,20 @@ I build full-stack web applications, workflow automations, and **grounded AI sys
 
 ### ⭐ Main Project
 
-#### [O que estou assinando?](https://github.com/brunostorti/o-que-estou-assinando) `Featured` `RAG` `Evaluation Harness`
-*Rental contract guarantee analyzer grounded in Brazilian Tenancy Law (Lei 8.245/1991).*
-- Runs locally in the browser with zero data sent to external servers; highlights contract clauses side-by-side with the applicable legal article and explicitly returns **"not confirmed"** when no source matches.
-- Built and benchmarked a **hybrid RAG + LLM evaluation harness** across **88 fictional test cases** comparing deterministic rules vs. local Ollama models (**Qwen 1.5B, 3B, 7B**). Because rules outperformed small local models (`71/88` vs. `59/88` and `58/88`), the public demo intentionally ships in deterministic rules mode.
-- **Tech:** JavaScript/Web, RAG, Ollama (Qwen), Evaluation Harness
+#### Sentinel `Featured` `B2B SaaS` `RAG` `LGPD`
+*Compliance and psychosocial risk management platform aligned with NR-1 and CIPA regulations.*
+- Co-founder & developer. Features anonymized psychosocial surveys, action plans grounded in hybrid RAG, company memory, Kanban sprints, and strict LGPD-compliant safeguards.
+- **Tech:** React, Next.js, TypeScript, Supabase, LLMs (Claude API), RAG
 
 ---
 
 ### 🚀 Other Projects
 
-#### Sentinel `B2B SaaS`
-*Compliance and psychosocial risk management platform aligned with NR-1 and CIPA regulations.*
-- Co-founder & developer. Features anonymized psychosocial surveys, action plans grounded in RAG, company memory, Kanban sprints, and LGPD-compliant safeguards.
-- **Tech:** React, TypeScript, Supabase, LLMs, RAG
+#### [O que estou assinando?](https://github.com/brunostorti/o-que-estou-assinando) `RAG` `Evaluation Harness`
+*Rental contract guarantee analyzer grounded in Brazilian Tenancy Law (Lei 8.245/1991).*
+- Runs locally in the browser with zero data sent to external servers; highlights contract clauses side-by-side with the applicable legal article and explicitly returns **"not confirmed"** when no source matches.
+- Built and benchmarked a **hybrid RAG + LLM evaluation harness** across **88 fictional test cases** comparing deterministic rules vs. local Ollama models (**Qwen 1.5B, 3B, 7B**). Because rules outperformed small local models (`71/88` vs. `59/88` and `58/88`), the public demo intentionally ships in deterministic rules mode.
+- **Tech:** JavaScript/Web, RAG, Ollama (Qwen), Evaluation Harness
 
 #### Meu Voo Atrasou `AI Eval`
 *Interactive flight delay/cancellation assistant grounded in official ANAC passenger regulations.*
@@ -65,4 +65,3 @@ I build full-stack web applications, workflow automations, and **grounded AI sys
 
 - **Portuguese:** Native | **English:** Advanced | **Spanish:** Intermediate
 - Open to **Junior / Trainee** opportunities in **AI Engineering, Software Engineering, Full-Stack Development, or Automation** (Remote or Hybrid – SP/ABC).
-- 
