@@ -13,7 +13,7 @@ I build full-stack web applications, workflow automations, and **grounded AI sys
 
 ### ⭐ Main Project
 
-#### Sentinel `Featured` `B2B SaaS` `RAG` `LGPD`
+#### [Sentinel](https://github.com/brunostorti/Sentinel) `Featured` `B2B SaaS` `RAG` `LGPD`
 *Compliance and psychosocial risk management platform aligned with NR-1 and CIPA regulations.*
 - Co-founder & developer. Features anonymized psychosocial surveys, action plans grounded in hybrid RAG, company memory, Kanban sprints, and strict LGPD-compliant safeguards.
 - **Tech:** React, Next.js, TypeScript, Supabase, LLMs (Claude API), RAG
